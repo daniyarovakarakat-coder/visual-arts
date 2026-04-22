@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarko | Digital Identity</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="grid-bg"></div>
+
+    <header>
+        <h1>GARYSHKER</h1>
+        <div class="subtitle">Media Technologies</div>
+        <p style="max-width: 500px; line-height: 1.8; opacity: 0.6; margin-top: 25px; font-weight: 300;">
+            Исследование цифрового «Я» через призму визуального искусства и программного кода.
+        </p>
+        <a href="#identity" class="btn">Вход в интерфейс</a>
+    </header>
+
+    <section id="identity">
+        <h2>Digital Identity & Works</h2>
+        <div class="card-container">
+            <a href="work-video.html" class="card-wrapper">
+                <div class="card">
+                    <h3>Visual Production</h3>
+                    <p>Трансформация реальности через монтаж. Видео как способ фиксации момента.</p>
+                </div>
+            </a>
+
+            <a href="work-code.html" class="card-wrapper">
+                <div class="card">
+                    <h3>Code Architecture</h3>
+                    <p>Построение цифровых миров с помощью Swift и веб-технологий.</p>
+                </div>
+            </a>
+
+            <a href="work-human.html" class="card-wrapper">
+                <div class="card">
+                    <h3>Human Factor</h3>
+                    <p>Спорт, музыка и то, что остается за пределами экрана.</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 | Self-Portrait Assignment | AITU
+    </footer>
+
+    <script>
+        
+        const cards = document.querySelectorAll('.card-wrapper');
+
+        
+        cards.forEach(card => {
+            card.addEventListener('click', function(e) {
+
+                card.classList.add('active');
+            });
+        });
+    </script>
+
+</body>
+</html>
